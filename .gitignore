@@ -4,7 +4,10 @@ node_modules
 Thumbs.db
 
 *.log
+<<<<<<< HEAD
 *.map
+=======
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
